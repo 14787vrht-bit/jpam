@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="es">
+  <!-- ==========================================
+     PROYECTO WEB INSTITUCIONAL JPAM
+     HTML5 Y CSS3 DESDE CERO
+     EPT - COMPUTACIÓN E INFORMÁTICA
+     CUARTO AÑO DE SECUNDARIA
+     AVANCE ACUMULADO: FICHAS 01 - 12
+     AÑO ESCOLAR 2026
+     ========================================== -->
+
+  <head>
+    <!-- 01. CONFIGURACIÓN GENERAL -->
+
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>I.E. JPAM - Olmos</title>
+    <!-- FICHA 12: ICONO INSTITUCIONAL -->
+    <link rel="icon" type="image/png" href="img/logo.png" />
+
+    <!-- CONEXIÓN CON CSS -->
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- 02. ENCABEZADO INSTITUCIONAL -->
+
+    <header class="encabezado">
+      <div class="logo">
+        <img src="img/logo.png" alt="Insignia del colegio JPAM" />
+
+        <div class="titulo">
+          <p>I.E. CAP. E.P.</p>
+
+          <h1>Julio Ponce Antúnez de Mayolo</h1>
+        </div>
+      </div>
+
+      <!-- MENÚ DE NAVEGACIÓN -->
+
+      <nav class="menu">
+        <a href="#inicio">Inicio</a>
+
+        <a href="#nosotros">Nosotros</a>
+
+        <a href="#especialidades">Especialidades</a>
+
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <!-- 03. CONTENIDO PRINCIPAL -->
+
+    <main>
+      <!-- 04. PORTADA PRINCIPAL -->
+
+      <section id="inicio" class="portada">
+        <div class="contenido-portada">
+          <p class="etiqueta-portada">EDUCACIÓN TÉCNICA | OLMOS</p>
+
+          <h2>
+            Construyendo<br />
+            nuestro <span>futuro</span>
+          </h2>
+
+          <p class="descripcion-portada">
+            Formamos estudiantes con competencias técnicas, creatividad y visión
+            emprendedora.
+          </p>
+
+          <!-- 05. BOTONES ANIMADOS - FICHA 06 -->
+
+          <div class="botones">
+            <a href="#especialidades" class="btn-principal">
+              Explora nuestras especialidades
+            </a>
+
+            <a href="#nosotros" class="btn-secundario"> Conócenos </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================
+             06. TEXTO EN MOVIMIENTO
+             NUEVO CONTENIDO - FICHA 07
+             ================================== -->
+
+      <div class="marquesina">
+        <!-- CONTROL PARA PAUSAR LA ANIMACIÓN -->
+
+        <input type="checkbox" id="pausar-marquesina" class="control-pausa" />
+
+        <label for="pausar-marquesina" class="etiqueta-pausa">
+          Pausar movimiento
+        </label>
+
+        <!-- VENTANA VISIBLE DE LA MARQUESINA -->
+
+        <div class="marquesina-ventana">
+          <!-- PISTA QUE SE DESPLAZA -->
+
+          <div class="marquesina-track">
+            <!-- TEXTO ORIGINAL -->
+
+            <span class="texto-movimiento">
+              ✦ IDENTIDAD INSTITUCIONAL ✦ INNOVACIÓN ✦ EMPRENDIMIENTO ✦
+              EDUCACIÓN TÉCNICA ✦ ORGULLO JPAM
+            </span>
+
+            <!-- TEXTO DUPLICADO -->
+
+            <span class="texto-movimiento" aria-hidden="true">
+              ✦ IDENTIDAD INSTITUCIONAL ✦ INNOVACIÓN ✦ EMPRENDIMIENTO ✦
+              EDUCACIÓN TÉCNICA ✦ ORGULLO JPAM
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- FIN DE LA MARQUESINA -->
+
+      <!-- 07. INFORMACIÓN INSTITUCIONAL -->
+
+      <section id="nosotros">
+        <h2>Nuestra institución</h2>
+
+        <p>Aprendemos para la vida mediante la educación técnica.</p>
+      </section>
+
+      <!-- 08. ESPECIALIDADES TÉCNICAS -->
+
+      <!-- =====================================
+     FICHA 08 - ESPECIALIDADES TÉCNICAS
+     ===================================== -->
+
+      <section id="especialidades">
+        <!-- TÍTULO DE LA SECCIÓN -->
+
+        <div class="titulo-seccion">
+          <p class="etiqueta-seccion">FORMACIÓN TÉCNICA PARA LA VIDA</p>
+
+          <h2>Nuestras especialidades</h2>
+
+          <div class="linea-decorativa"></div>
+
+          <p>
+            Desarrollamos competencias técnicas, creatividad y espíritu
+            emprendedor.
+          </p>
+        </div>
+
+        <!-- CONTENEDOR DE LAS SEIS TARJETAS -->
+
+        <div class="contenedor-tarjetas">
+          <!-- TARJETA 01: COMPUTACIÓN -->
+
+          <article class="tarjeta">
+            <div class="tarjeta-imagen">
+              <img src="img/computacion.png" alt="Computación e Informática" />
+            </div>
+
+            <div class="tarjeta-contenido">
+              <span class="categoria"> 01 | TECNOLOGÍA </span>
+
+              <h3>Computación e Informática</h3>
+
+              <p>Diseño web, programación y herramientas digitales.</p>
+            </div>
+          </article>
+
+          <!-- TARJETA 02: EBANISTERÍA -->
+
+          <article class="tarjeta">
+            <div class="tarjeta-imagen">
+              <img src="img/ebanisteria.jpg" alt="Ebanistería" />
+            </div>
+
+            <div class="tarjeta-contenido">
+              <span class="categoria"> 02 | DISEÑO Y PRODUCCIÓN </span>
+
+              <h3>Ebanistería</h3>
+
+              <p>Diseño y elaboración de productos de madera.</p>
+            </div>
+          </article>
+
+          <!-- TARJETA 03: INDUSTRIAS ALIMENTARIAS -->
+
+          <article class="tarjeta">
+            <div class="tarjeta-imagen">
+              <img src="img/alimentarias.jpg" alt="Industrias Alimentarias" />
+            </div>
+
+            <div class="tarjeta-contenido">
+              <span class="categoria"> 03 | TRANSFORMACIÓN </span>
+
+              <h3>Industrias Alimentarias</h3>
+
+              <p>
+                Transformación, conservación y elaboración de productos
+                alimenticios.
+              </p>
+            </div>
+          </article>
+
+          <!-- TARJETA 04: MECÁNICA DE PRODUCCIÓN -->
+
+          <article class="tarjeta">
+            <div class="tarjeta-imagen">
+              <img src="img/mecanica.jpg" alt="Mecánica de Producción" />
+            </div>
+
+            <div class="tarjeta-contenido">
+              <span class="categoria"> 04 | INDUSTRIA </span>
+
+              <h3>Mecánica de Producción</h3>
+
+              <p>Diseño, fabricación y procesos de producción mecánica.</p>
+            </div>
+          </article>
+
+          <!-- TARJETA 05: AGROPECUARIA -->
+
+          <article class="tarjeta">
+            <div class="tarjeta-imagen">
+              <img src="img/agropecuaria.jpg" alt="Agropecuaria" />
+            </div>
+
+            <div class="tarjeta-contenido">
+              <span class="categoria"> 05 | PRODUCCIÓN SOSTENIBLE </span>
+
+              <h3>Agropecuaria</h3>
+
+              <p>Producción agrícola, pecuaria y emprendimiento sostenible.</p>
+            </div>
+          </article>
+
+          <!-- TARJETA 06: ELECTRICIDAD -->
+
+          <article class="tarjeta">
+            <div class="tarjeta-imagen">
+              <img src="img/electricidad.jpg" alt="Electricidad" />
+            </div>
+
+            <div class="tarjeta-contenido">
+              <span class="categoria"> 06 | ENERGÍA Y TECNOLOGÍA </span>
+
+              <h3>Electricidad</h3>
+
+              <p>Fundamentos eléctricos, circuitos y tecnología energética.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- FIN DE LA FICHA 08 -->
+
+      <!-- ========================================
+     FICHA 11 - CONTACTO INSTITUCIONAL
+========================================= -->
+
+      <section id="contacto" class="contacto">
+        <!-- Título de la sección -->
+        <div class="titulo-contacto">
+          <p class="etiqueta-contacto">ESTAMOS PARA ORIENTARTE</p>
+
+          <h2>Contáctanos</h2>
+
+          <div class="linea-contacto"></div>
+
+          <p>
+            Conoce más sobre nuestra institución y sus especialidades técnicas.
+          </p>
+        </div>
+
+        <!-- Contenedor de las dos columnas -->
+        <div class="contenedor-contacto">
+          <!-- Columna izquierda -->
+          <div class="informacion-contacto">
+            <h3>Información institucional</h3>
+
+            <div class="dato-contacto">
+              <span>📍</span>
+              <div>
+                <h4>Ubicación</h4>
+                <p>Olmos, Lambayeque, Perú</p>
+              </div>
+            </div>
+
+            <div class="dato-contacto">
+              <span>✉️</span>
+              <div>
+                <h4>Correo institucional</h4>
+                <p>Por actualizar</p>
+              </div>
+            </div>
+
+            <div class="dato-contacto">
+              <span>☎️</span>
+              <div>
+                <h4>Teléfono</h4>
+                <p>Por actualizar</p>
+              </div>
+            </div>
+
+            <div class="dato-contacto">
+              <span>🎓</span>
+              <div>
+                <h4>Nuestra identidad</h4>
+                <p>Educación técnica para la vida</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Columna derecha -->
+          <form class="formulario-contacto">
+            <h3>Envíanos un mensaje</h3>
+
+            <label for="nombre"> Nombres y apellidos </label>
+
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              placeholder="Escribe tu nombre"
+              required
+            />
+
+            <label for="correo"> Correo electrónico </label>
+
+            <input
+              type="email"
+              id="correo"
+              name="correo"
+              placeholder="correo@ejemplo.com"
+              required
+            />
+
+            <label for="asunto">Asunto</label>
+
+            <select id="asunto" name="asunto" required>
+              <option value="">Selecciona un asunto</option>
+              <option value="informacion">Información institucional</option>
+              <option value="especialidades">Especialidades técnicas</option>
+              <option value="matricula">Matrícula</option>
+              <option value="otros">Otras consultas</option>
+            </select>
+
+            <label for="mensaje">Mensaje</label>
+
+            <textarea
+              id="mensaje"
+              name="mensaje"
+              rows="5"
+              placeholder="Escribe tu consulta..."
+              required
+            ></textarea>
+
+            <button type="button" class="btn-enviar">Enviar mensaje</button>
+
+            <small>
+              Formulario demostrativo. Envío de mensajes aún no habilitado.
+            </small>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- 09. PIE DE PÁGINA -->
+
+    <footer>
+      <p>I.E. Cap. E.P. Julio Ponce Antúnez de Mayolo</p>
+
+      <p>Olmos - Lambayeque - Perú</p>
+
+      <p>2026 | Proyecto educativo</p>
+    </footer>
+
+    <!-- FIN DEL HTML - FICHA 07 -->
+  </body>
+</html>

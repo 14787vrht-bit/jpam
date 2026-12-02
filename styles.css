@@ -1,0 +1,1196 @@
+/* ==========================================
+   PROYECTO WEB INSTITUCIONAL JPAM
+   HTML5 Y CSS3 DESDE CERO
+   EPT - COMPUTACIÓN E INFORMÁTICA
+   CUARTO AÑO DE SECUNDARIA
+   AVANCE ACUMULADO: FICHAS 01 - 07
+   ========================================== */
+
+/* 01. CONFIGURACIÓN GENERAL */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f7fb;
+  color: #0b1428;
+}
+
+/* 02. ENCABEZADO INSTITUCIONAL */
+
+.encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  background-color: #0b1428;
+  padding: 15px 5%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* 03. CONTENEDOR DEL LOGO */
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* 04. INSIGNIA DEL COLEGIO */
+
+.logo img {
+  width: 70px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+/* 05. TEXTO SUPERIOR DEL NOMBRE */
+
+.titulo p {
+  color: #38bdf8;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin: 0;
+}
+
+/* 06. NOMBRE DEL COLEGIO */
+
+.titulo h1 {
+  color: white;
+  font-size: 22px;
+  margin: 5px 0 0;
+}
+
+/* 07. MENÚ DE NAVEGACIÓN */
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* 08. ENLACES DEL MENÚ */
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: bold;
+  padding: 10px 14px;
+  border-radius: 6px;
+
+  transition:
+    background-color 0.3s,
+    color 0.3s,
+    transform 0.3s;
+}
+
+/* 09. EFECTO HOVER DEL MENÚ */
+
+.menu a:hover,
+.menu a:focus-visible {
+  background-color: #38bdf8;
+  color: #0b1428;
+  transform: translateY(-3px);
+}
+
+/* 10. SECCIONES GENERALES */
+
+section {
+  padding: 30px;
+  scroll-margin-top: 180px;
+}
+
+/* 11. PORTADA PRINCIPAL */
+
+.portada {
+  background-color: #0b1428;
+
+  background-image:
+    linear-gradient(
+      to right,
+      rgba(11, 20, 40, 0.95),
+      rgba(11, 20, 40, 0.65),
+      rgba(11, 20, 40, 0.15)
+    ),
+    url("img/portada.jpg");
+
+  background-size: cover;
+
+  /* Conservamos la corrección de la ficha 05 */
+
+  background-position: center top;
+
+  background-repeat: no-repeat;
+
+  min-height: 550px;
+
+  display: flex;
+
+  align-items: center;
+
+  padding: 60px 7%;
+
+  color: white;
+
+  text-align: left;
+}
+
+/* 12. CONTENEDOR DEL TEXTO */
+
+.contenido-portada {
+  max-width: 650px;
+}
+
+/* 13. ETIQUETA SUPERIOR */
+
+.etiqueta-portada {
+  color: #7dd3fc;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin: 0 0 20px;
+}
+
+/* 14. TÍTULO PRINCIPAL */
+
+.contenido-portada h2 {
+  color: white;
+  font-size: clamp(36px, 5vw, 65px);
+  line-height: 1.1;
+  margin: 0 0 25px;
+
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+/* 15. PALABRA DESTACADA */
+
+.contenido-portada h2 span {
+  color: #38bdf8;
+}
+
+/* 16. DESCRIPCIÓN DE LA PORTADA */
+
+.descripcion-portada {
+  color: #f1f5f9;
+  font-size: 20px;
+  line-height: 1.7;
+  max-width: 550px;
+  margin-bottom: 30px;
+}
+
+/* ==========================================
+   BOTONES ANIMADOS - FICHA 06
+   ========================================== */
+
+/* 17. CONTENEDOR DE LOS BOTONES */
+
+.botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+/* 18. BOTÓN PRINCIPAL */
+
+.btn-principal {
+  display: inline-block;
+  background-color: #38bdf8;
+  color: #0b1428;
+  padding: 14px 24px;
+  border: 2px solid #38bdf8;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+
+  transition:
+    transform 0.3s,
+    background-color 0.3s,
+    box-shadow 0.3s;
+}
+
+/* 19. EFECTO HOVER DEL BOTÓN PRINCIPAL */
+
+.btn-principal:hover,
+.btn-principal:focus-visible {
+  transform: translateY(-6px);
+  background-color: #7dd3fc;
+
+  box-shadow: 0 10px 25px rgba(56, 189, 248, 0.45);
+}
+
+/* 20. EFECTO DE PULSACIÓN */
+
+.btn-principal:active {
+  transform: scale(0.95);
+}
+
+/* 21. BOTÓN SECUNDARIO */
+
+.btn-secundario {
+  display: inline-block;
+  color: white;
+  padding: 14px 24px;
+  border: 2px solid white;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+
+  background-image: linear-gradient(to right, white 50%, transparent 50%);
+
+  background-size: 200% 100%;
+
+  background-position: right;
+
+  transition:
+    background-position 0.4s,
+    color 0.3s,
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+/* 22. EFECTO HOVER DEL BOTÓN SECUNDARIO */
+
+.btn-secundario:hover,
+.btn-secundario:focus-visible {
+  background-position: left;
+  color: #0b1428;
+  transform: translateY(-4px);
+
+  box-shadow: 0 8px 20px rgba(255, 255, 255, 0.25);
+}
+
+/* 23. EFECTO DE PULSACIÓN */
+
+.btn-secundario:active {
+  transform: scale(0.95);
+}
+
+/* ==========================================
+   NUEVOS ESTILOS - FICHA N.º 07
+   TEXTO EN MOVIMIENTO CON CSS
+   ========================================== */
+
+/* 24. CONTENEDOR GENERAL DE LA MARQUESINA */
+
+.marquesina {
+  width: 100%;
+
+  background-color: #0b1428;
+
+  border-top: 3px solid #38bdf8;
+
+  border-bottom: 3px solid #38bdf8;
+
+  padding: 18px 15px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+}
+
+/* 25. CONTROL PARA PAUSAR EL MOVIMIENTO */
+
+.control-pausa {
+  width: 16px;
+  height: 16px;
+  accent-color: #38bdf8;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* 26. ETIQUETA DEL CONTROL DE PAUSA */
+
+.etiqueta-pausa {
+  color: white;
+  font-size: 12px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* 27. VENTANA VISIBLE DE LA MARQUESINA */
+
+.marquesina-ventana {
+  /* Ocupa el espacio disponible */
+
+  flex: 1;
+
+  min-width: 0;
+
+  /* Oculta el texto que sale del contenedor */
+
+  overflow: hidden;
+}
+
+/* 28. PISTA DE TEXTO ANIMADA */
+
+.marquesina-track {
+  /* Coloca los textos uno al lado del otro */
+
+  display: flex;
+
+  /* Ajusta el ancho al contenido */
+
+  width: max-content;
+
+  /* Garantiza dos copias suficientemente anchas */
+
+  min-width: 200%;
+
+  /* Aplica la animación */
+
+  animation: deslizar 20s linear infinite;
+}
+
+/* 29. DISEÑO DEL TEXTO EN MOVIMIENTO */
+
+.texto-movimiento {
+  /* Evita que el texto se comprima */
+
+  flex-shrink: 0;
+
+  /* Permite completar el ancho de la pista */
+
+  flex-grow: 1;
+
+  /* Mantiene el texto en una sola línea */
+
+  white-space: nowrap;
+
+  /* Separación entre las copias */
+
+  padding-right: 40px;
+
+  padding-left: 10px;
+
+  /* Apariencia del texto */
+
+  color: #facc15;
+
+  font-size: 24px;
+
+  font-weight: 800;
+
+  letter-spacing: 2px;
+
+  text-align: center;
+}
+
+/* 30. DEFINICIÓN DE LA ANIMACIÓN */
+
+@keyframes deslizar {
+  from {
+    /* Posición inicial */
+
+    transform: translateX(0);
+  }
+
+  to {
+    /* Desplazamiento hacia la izquierda */
+
+    transform: translateX(-50%);
+  }
+}
+
+/* 31. PAUSA AL PASAR EL CURSOR */
+
+.marquesina-ventana:hover .marquesina-track {
+  animation-play-state: paused;
+}
+
+/* 32. PAUSA MEDIANTE LA CASILLA DE CONTROL */
+
+.control-pausa:checked ~ .marquesina-ventana .marquesina-track {
+  animation-play-state: paused;
+}
+
+/* ==========================================
+   ESTILOS DE LAS DEMÁS SECCIONES
+   ========================================== */
+
+/* 33. SECCIÓN NOSOTROS */
+
+#nosotros {
+  background-color: white;
+}
+
+/* 34. SECCIÓN ESPECIALIDADES */
+
+#especialidades {
+  background-color: #f5f7fb;
+}
+
+/* 35. TÍTULOS SECUNDARIOS */
+
+h2 {
+  color: #1e3a5f;
+  font-size: 30px;
+}
+
+/* 36. SUBTÍTULOS */
+
+h3 {
+  color: #0b1428;
+  font-size: 22px;
+}
+
+/* 37. PÁRRAFOS GENERALES */
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* 38. TARJETAS DE ESPECIALIDADES */
+
+article {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 15px;
+  border: 1px solid #dbeafe;
+  border-radius: 10px;
+}
+
+/* 39. PIE DE PÁGINA */
+
+footer {
+  background-color: #0b1428;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  scroll-margin-top: 180px;
+}
+
+/* ==========================================
+   40. ADAPTACIÓN A DISPOSITIVOS MÓVILES
+   ========================================== */
+
+@media (max-width: 768px) {
+  .encabezado {
+    position: static;
+    justify-content: center;
+  }
+
+  .logo {
+    justify-content: center;
+  }
+
+  .logo img {
+    width: 60px;
+  }
+
+  .titulo h1 {
+    font-size: 18px;
+  }
+
+  .menu {
+    justify-content: center;
+  }
+
+  .menu a {
+    font-size: 14px;
+    padding: 8px 10px;
+  }
+
+  section {
+    padding: 20px;
+    scroll-margin-top: 0;
+  }
+
+  h2 {
+    font-size: 26px;
+  }
+
+  .portada {
+    min-height: 480px;
+    padding: 40px 6%;
+
+    background-image:
+      linear-gradient(rgba(11, 20, 40, 0.8), rgba(11, 20, 40, 0.8)),
+      url("img/portada.jpg");
+  }
+
+  .contenido-portada h2 {
+    font-size: 38px;
+  }
+
+  .descripcion-portada {
+    font-size: 17px;
+  }
+
+  .etiqueta-portada {
+    font-size: 12px;
+  }
+
+  .botones {
+    flex-direction: column;
+  }
+
+  /* Adaptación de la marquesina */
+
+  .marquesina {
+    padding: 12px 10px;
+    flex-wrap: wrap;
+  }
+
+  .marquesina-ventana {
+    flex-basis: 100%;
+  }
+
+  .texto-movimiento {
+    font-size: 18px;
+    letter-spacing: 1px;
+  }
+
+  footer {
+    scroll-margin-top: 0;
+  }
+}
+
+/* ==========================================
+   41. ACCESIBILIDAD DE LAS ANIMACIONES
+   ========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .menu a,
+  .btn-principal,
+  .btn-secundario {
+    transition: none;
+  }
+
+  .menu a:hover,
+  .menu a:focus-visible,
+  .btn-principal:hover,
+  .btn-principal:focus-visible,
+  .btn-principal:active,
+  .btn-secundario:hover,
+  .btn-secundario:focus-visible,
+  .btn-secundario:active {
+    transform: none;
+  }
+
+  /* Desactiva el movimiento continuo */
+
+  .marquesina-track {
+    animation: none;
+    width: 100%;
+    min-width: 0;
+  }
+
+  /* Permite leer todo el mensaje */
+
+  .texto-movimiento {
+    white-space: normal;
+    flex-shrink: 1;
+    padding: 5px;
+  }
+
+  /* Oculta la copia innecesaria */
+
+  .texto-movimiento[aria-hidden="true"] {
+    display: none;
+  }
+
+  /* Oculta el control cuando no hay animación */
+
+  .control-pausa,
+  .etiqueta-pausa {
+    display: none;
+  }
+}
+
+/* ==========================================
+   FIN DEL ARCHIVO CSS
+   AVANCE HASTA LA FICHA N.º 07
+   ========================================== */
+
+/* ==========================================
+   FICHA 08 - TARJETAS INTERACTIVAS
+   PROYECTO WEB INSTITUCIONAL JPAM
+   ========================================== */
+
+/* 1. SECCIÓN DE ESPECIALIDADES */
+
+#especialidades {
+  background-color: #f1f5f9;
+  padding: 70px 7%;
+}
+
+/* 2. ENCABEZADO DE LA SECCIÓN */
+
+.titulo-seccion {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 40px;
+}
+
+.etiqueta-seccion {
+  color: #0284c7;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.titulo-seccion h2 {
+  color: #0b1428;
+  font-size: 38px;
+  margin: 15px 0;
+}
+
+.linea-decorativa {
+  width: 70px;
+  height: 4px;
+  background-color: #38bdf8;
+  border-radius: 5px;
+  margin: 15px auto;
+}
+
+.titulo-seccion p:not(.etiqueta-seccion) {
+  color: #475569;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* 3. DISTRIBUCIÓN EN TRES COLUMNAS */
+
+.contenedor-tarjetas {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* 4. DISEÑO DE LAS TARJETAS */
+
+#especialidades .tarjeta {
+  background-color: white;
+  border-radius: 15px;
+  overflow: hidden;
+  border: 1px solid #dbeafe;
+  padding: 0;
+  margin: 0;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition:
+    transform 0.4s,
+    box-shadow 0.4s;
+}
+
+/* 5. EFECTO DE ELEVACIÓN */
+
+#especialidades .tarjeta:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.18);
+}
+
+/* 6. CONTENEDOR DE LA IMAGEN */
+
+.tarjeta-imagen {
+  width: 100%;
+  height: 230px;
+  overflow: hidden;
+  background-color: #dbeafe;
+}
+
+/* 7. AJUSTE DE LA FOTOGRAFÍA */
+
+.tarjeta-imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s;
+}
+
+/* 8. EFECTO ZOOM */
+
+.tarjeta:hover .tarjeta-imagen img {
+  transform: scale(1.1);
+}
+
+/* 9. CONTENIDO DE LA TARJETA */
+
+.tarjeta-contenido {
+  padding: 25px;
+}
+
+.categoria {
+  color: #0284c7;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.tarjeta-contenido h3 {
+  color: #0b1428;
+  font-size: 22px;
+  margin: 12px 0;
+}
+
+.tarjeta-contenido p {
+  color: #475569;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+/* 10. ADAPTACIÓN A TABLETAS */
+
+@media (max-width: 1024px) {
+  .contenedor-tarjetas {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* 11. ADAPTACIÓN A CELULARES */
+
+@media (max-width: 600px) {
+  #especialidades {
+    padding: 45px 6%;
+  }
+
+  .contenedor-tarjetas {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .titulo-seccion h2 {
+    font-size: 30px;
+  }
+
+  .tarjeta-imagen {
+    height: 200px;
+  }
+}
+
+/* 12. ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+  #especialidades .tarjeta,
+  .tarjeta-imagen img {
+    transition: none;
+  }
+
+  #especialidades .tarjeta:hover,
+  .tarjeta:hover .tarjeta-imagen img {
+    transform: none;
+  }
+}
+
+/* ==========================================
+   FIN DE LA FICHA 08
+   ========================================== */
+
+/* ==========================================
+   FICHA 09 - ANIMACIONES DE ENTRADA
+   PROYECTO WEB INSTITUCIONAL JPAM
+   ========================================== */
+
+/* 1. CREAMOS LA ANIMACIÓN */
+
+@keyframes aparecerJPAM {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 2. ANIMAMOS LA ETIQUETA SUPERIOR */
+
+.portada .etiqueta-portada {
+  animation: aparecerJPAM 0.7s ease-out both;
+}
+
+/* 3. ANIMAMOS EL TÍTULO PRINCIPAL */
+
+.portada h2 {
+  animation: aparecerJPAM 0.8s ease-out 0.3s both;
+}
+
+/* 4. ANIMAMOS LA DESCRIPCIÓN */
+
+.portada .descripcion-portada {
+  animation: aparecerJPAM 0.8s ease-out 0.6s both;
+}
+
+/* 5. ANIMAMOS EL CONTENEDOR DE BOTONES */
+
+.portada .botones {
+  animation: aparecerJPAM 0.8s ease-out 0.9s both;
+}
+
+/* 6. ACCESIBILIDAD */
+
+/* Respetamos la preferencia de las personas
+   que necesitan reducir las animaciones. */
+
+@media (prefers-reduced-motion: reduce) {
+  .portada .etiqueta-portada,
+  .portada h2,
+  .portada .descripcion-portada,
+  .portada .botones {
+    animation: none;
+  }
+}
+
+/* ==========================================
+   FIN DE LA FICHA 09
+   ========================================== */
+/* =========================================
+   FICHA 10 - DISEÑO WEB RESPONSIVE
+   PROYECTO WEB INSTITUCIONAL JPAM
+   ========================================= */
+
+/* 01. ADAPTACIÓN PARA TABLETAS */
+
+@media (max-width: 1024px) {
+  .encabezado {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 5%;
+  }
+
+  .encabezado nav {
+    width: 100%;
+    text-align: center;
+  }
+
+  .contenido-portada {
+    max-width: 100%;
+  }
+}
+
+/* 02. ADAPTACIÓN PARA CELULARES */
+
+@media (max-width: 600px) {
+  /* Encabezado institucional */
+
+  .encabezado {
+    padding: 12px 4%;
+    gap: 8px;
+  }
+
+  .encabezado img {
+    width: 52px;
+    height: auto;
+  }
+
+  .encabezado h1 {
+    font-size: 16px;
+    line-height: 1.3;
+  }
+
+  /* Menú de navegación */
+
+  .encabezado nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 8px;
+    padding: 0;
+    margin: 0;
+  }
+
+  .encabezado nav a {
+    display: inline-block;
+    font-size: 12px;
+    padding: 8px 5px;
+  }
+
+  /* Portada institucional */
+
+  .portada {
+    min-height: 480px;
+    height: auto;
+    padding: 45px 6%;
+    background-position: center;
+  }
+
+  .contenido-portada {
+    width: 100%;
+  }
+
+  .etiqueta-portada {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  .portada h2 {
+    font-size: clamp(30px, 8vw, 40px);
+    line-height: 1.15;
+  }
+
+  .descripcion-portada {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  /* Botones de la portada */
+
+  .botones {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .btn-principal,
+  .btn-secundario {
+    width: 100%;
+    text-align: center;
+    font-size: 15px;
+  }
+
+  /* Pie de página */
+
+  footer {
+    padding: 30px 5%;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+}
+
+/* FIN DE LA FICHA 10 */
+
+/* ========================================
+   FICHA 11 - CONTACTO INSTITUCIONAL
+========================================= */
+
+.contacto {
+  padding: 80px 7%;
+  background-color: #eff4f9;
+  scroll-margin-top: 130px;
+}
+
+/* Título de la sección */
+
+.titulo-contacto {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.etiqueta-contacto {
+  color: #0079b8;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.titulo-contacto h2 {
+  color: #0b1428;
+  font-size: clamp(28px, 4vw, 40px);
+  margin: 15px 0;
+}
+
+.linea-contacto {
+  width: 70px;
+  height: 4px;
+  background-color: #38bdf8;
+  margin: 20px auto;
+  border-radius: 5px;
+}
+
+.titulo-contacto > p:last-child {
+  color: #475569;
+  line-height: 1.7;
+}
+
+/* Distribución en dos columnas */
+
+.contenedor-contacto {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+  align-items: stretch;
+}
+
+/* Panel de información */
+
+.informacion-contacto {
+  background-color: #0b1428;
+  color: white;
+  padding: 35px;
+  border-radius: 16px;
+}
+
+.informacion-contacto h3 {
+  color: white;
+  font-size: 25px;
+  margin-top: 0;
+  margin-bottom: 35px;
+}
+
+.dato-contacto {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.dato-contacto span {
+  font-size: 26px;
+}
+
+.dato-contacto h4 {
+  color: #38bdf8;
+  margin: 0 0 8px;
+}
+
+.dato-contacto p {
+  color: #e2e8f0;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Diseño del formulario */
+
+.formulario-contacto {
+  background-color: white;
+  padding: 35px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.formulario-contacto h3 {
+  color: #0b1428;
+  font-size: 25px;
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+.formulario-contacto label {
+  color: #334155;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+/* Campos del formulario */
+
+.formulario-contacto input,
+.formulario-contacto select,
+.formulario-contacto textarea {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 20px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 16px;
+  background-color: #f8fafc;
+  color: #0b1428;
+  transition:
+    border-color 0.3s,
+    box-shadow 0.3s;
+}
+
+.formulario-contacto textarea {
+  resize: vertical;
+}
+
+/* Efecto al seleccionar un campo */
+
+.formulario-contacto input:focus,
+.formulario-contacto select:focus,
+.formulario-contacto textarea:focus {
+  outline: none;
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2);
+}
+
+/* Botón de envío */
+
+.btn-enviar {
+  background-color: #38bdf8;
+  color: #0b1428;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition:
+    background-color 0.3s,
+    transform 0.3s;
+}
+
+.btn-enviar:hover {
+  background-color: #0ea5e9;
+  transform: translateY(-3px);
+}
+
+.btn-enviar:focus-visible {
+  outline: 3px solid #0369a1;
+  outline-offset: 3px;
+}
+
+.formulario-contacto small {
+  color: #64748b;
+  text-align: center;
+  margin-top: 15px;
+  line-height: 1.5;
+}
+
+/* Adaptación para tabletas */
+
+@media (max-width: 1024px) {
+  .contenedor-contacto {
+    grid-template-columns: 1fr;
+  }
+
+  .contacto {
+    scroll-margin-top: 20px;
+  }
+}
+
+/* Adaptación para celulares */
+
+@media (max-width: 600px) {
+  .contacto {
+    padding: 45px 6%;
+  }
+
+  .informacion-contacto,
+  .formulario-contacto {
+    padding: 22px;
+  }
+
+  .contenedor-contacto {
+    gap: 20px;
+  }
+
+  .informacion-contacto h3,
+  .formulario-contacto h3 {
+    font-size: 21px;
+  }
+}
